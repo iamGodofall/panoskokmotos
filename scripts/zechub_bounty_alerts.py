@@ -19,7 +19,7 @@ LABEL = "zechub-bounty"
 MATCH_LABEL = "matches-you"
 MATCH_WORDS = re.compile(
     r"translat|greek|ελλην|nonprofit|non-profit|donat|charit|educat|explainer|"
-    r"newsletter|digest|zecweekly|shielded news|wiki|next\.?js|react|tachyon",
+    r"newsletter|digest|zecweekly|shielded news|wiki|next\.?js|react|tachyon|carrusel|design|educativo|español|imágenes|png|0xramp",
     re.IGNORECASE,
 )
 TEST_TITLE = re.compile(r"^\W*(test|prueba)\b|tarea de prueba", re.IGNORECASE)
